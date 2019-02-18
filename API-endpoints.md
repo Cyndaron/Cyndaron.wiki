@@ -15,3 +15,7 @@
 | `/sub/addtomenu` | POST | |
 | `/sub/delete/<id>` | POST |
 | `/sub/edit/<id>` | POST | `name`
+| `/user/add` | POST | `username`, `email`, `level`; `password` (optional)
+| `/user/delete/<id>` | POST |
+| `/user/edit/<id>` | POST | `username`, `email`, `level`
+| `/user/resetpassword/<id>` | POST |
